@@ -56,7 +56,6 @@ After adding pieces or photos:
 2. Commit: `git add -A` then `git commit -m "Add new pieces"`.
 3. Run `git push`. The site updates in a minute or two.
 
-This repo uses my personal GitHub account (remote `git@github-personal:SarahJP5/chinacloset.git`), so it will not touch the work account.
 
 ## Ideas and to-dos
 

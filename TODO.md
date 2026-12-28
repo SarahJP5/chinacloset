@@ -9,8 +9,6 @@ Features I want to add to the site eventually.
 
 ## Ideas
 
-- [ ] Filter by production company
-- [ ] Sort by price (once prices are filled in)
 - [ ] Click a card to see a bigger photo and all the details
 - [ ] Show the total value of the collection in the summary bar
 - [ ] Add a wishlist section for pieces I want to collect
@@ -21,3 +19,5 @@ Features I want to add to the site eventually.
 - [x] Show every piece on a card
 - [x] Search, filter by type, and sort
 - [x] Publish the site on GitHub Pages
+- [x] Filter by production company
+- [x] Sort by price

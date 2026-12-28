@@ -38,10 +38,14 @@ export function sortItems(items, key, direction = 'asc') {
   return [...items].sort((a, b) => {
     const x = valueOf(a);
     const y = valueOf(b);
-    if (x === null && y === null) return 0;
+    const name_a = a.name.toLowerCase();
+    const name_b = b.name.toLowerCase();
+    if (x === null && y === null) return name_a.localeCompare(name_b);
     if (x === null) return 1;
     if (y === null) return -1;
-    return sign * (typeof x === 'string' ? x.localeCompare(y) : x - y);
+
+    const compVal = sign * (typeof x === 'string' ? x.localeCompare(y) : x - y);
+    return compVal || name_a.localeCompare(name_b);
   });
 }
 

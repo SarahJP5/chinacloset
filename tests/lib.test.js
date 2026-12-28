@@ -75,8 +75,37 @@ test('sortItems by cpm sorts numbers, not text, and puts blanks last in both dir
 
 test('sortItems by year uses the first year of the date range, blanks last', () => {
   assert.deepEqual(sortItems(items, 'year').map((i) => i.name), [
-    'Tea Cup', 'Hazel Atlas Goblet', 'Vaseline Shoe', 'carnival plate',
+    'Tea Cup', 'Hazel Atlas Goblet', 'carnival plate', 'Vaseline Shoe',
   ]);
+});
+
+test('sortItems by price sorts numbers, not text, and puts blanks last in both directions', () => {
+  const cheap = item({ name: 'Cheap', price: 9 });
+  const dear = item({ name: 'Dear', price: 100 });
+  const unpriced = item({ name: 'Unpriced' });
+  const list = [unpriced, dear, cheap];
+  assert.deepEqual(sortItems(list, 'price').map((i) => i.name), ['Cheap', 'Dear', 'Unpriced']);
+  assert.deepEqual(sortItems(list, 'price', 'desc').map((i) => i.name), ['Dear', 'Cheap', 'Unpriced']);
+});
+
+test('sortItems puts pieces with no value in name order, whichever direction is chosen', () => {
+  const zebra = item({ name: 'Zebra dish' });
+  const apple = item({ name: 'apple dish' });
+  const mango = item({ name: 'Mango dish' });
+  const priced = item({ name: 'Priced', price: 5 });
+  const list = [zebra, priced, mango, apple];
+  const expected = ['Priced', 'apple dish', 'Mango dish', 'Zebra dish'];
+  assert.deepEqual(sortItems(list, 'price').map((i) => i.name), expected);
+  assert.deepEqual(sortItems(list, 'price', 'desc').map((i) => i.name), expected);
+});
+
+test('sortItems puts pieces with equal values in name order, whichever direction is chosen', () => {
+  const zebra = item({ name: 'Zebra dish', price: 20 });
+  const apple = item({ name: 'apple dish', price: 20 });
+  const cheap = item({ name: 'Cheap', price: 5 });
+  const list = [zebra, cheap, apple];
+  assert.deepEqual(sortItems(list, 'price').map((i) => i.name), ['Cheap', 'apple dish', 'Zebra dish']);
+  assert.deepEqual(sortItems(list, 'price', 'desc').map((i) => i.name), ['apple dish', 'Zebra dish', 'Cheap']);
 });
 
 test('startYear reads the first four-digit year, or null', () => {

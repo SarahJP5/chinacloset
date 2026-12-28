@@ -15,6 +15,8 @@ const SORT_OPTIONS = [
   { label: 'CPM (low to high)', key: 'cpm', direction: 'asc' },
   { label: 'Oldest first', key: 'year', direction: 'asc' },
   { label: 'Newest first', key: 'year', direction: 'desc' },
+  { label: 'Price (high to low)', key: 'price', direction: 'desc' },
+  { label: 'Price (low to high)', key: 'price', direction: 'asc' },
 ];
 
 function element(tag, className, text) {
