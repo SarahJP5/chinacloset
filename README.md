@@ -58,6 +58,10 @@ After adding pieces or photos:
 
 This repo uses my personal GitHub account (remote `git@github-personal:SarahJP5/chinacloset.git`), so it will not touch the work account.
 
+## Ideas and to-dos
+
+Features I want to add to the site are listed in [TODO.md](TODO.md).
+
 ## How it is organized
 
 ```
