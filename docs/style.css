@@ -110,7 +110,7 @@ dd { margin: 0; text-align: right; }
   cursor: pointer;
 }
 .summary button:hover {
-  filter: brightness(1.15);
+  filter: brightness(1.3);
 }
 .summary button[data-action="clear"]{
   background: transparent;
