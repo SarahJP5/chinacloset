@@ -46,6 +46,18 @@ Blank cells are simply left off the card. If a row has no Item Name or Type, the
 
 Cards without a photo show "No photo yet".
 
+## Publishing updates
+
+The site is hosted free on GitHub Pages at <https://sarahjp5.github.io/chinacloset/>, served from the `docs` folder of the `main` branch.
+
+After adding pieces or photos:
+
+1. Run `npm run build` and `npm test`.
+2. Commit: `git add -A` then `git commit -m "Add new pieces"`.
+3. Run `git push`. The site updates in a minute or two.
+
+This repo uses my personal GitHub account (remote `git@github-personal:SarahJP5/chinacloset.git`), so it will not touch the work account.
+
 ## How it is organized
 
 ```
