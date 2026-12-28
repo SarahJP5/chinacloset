@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Hazel Atlas Goblet",
+    "type": "Uranium",
+    "company": "Hazel Atlas",
+    "pattern": "Ribbed Optic Pattern",
+    "dates": "1920-1929",
+    "price": null,
+    "cpm": 27,
+    "image": null
+  },
+  {
+    "name": "Federal Glass Company Tea Cups",
+    "type": "Uranium",
+    "company": "Federal Glass Company",
+    "pattern": "Georgian Love Birds Pattern",
+    "dates": "1935-1936",
+    "price": null,
+    "cpm": 65,
+    "image": null
+  },
+  {
+    "name": "Federal Glass Company Saucers",
+    "type": "Uranium",
+    "company": "Federal Glass Company",
+    "pattern": "Georgian Love Birds Pattern",
+    "dates": "1935-1936",
+    "price": null,
+    "cpm": 93,
+    "image": null
+  },
+  {
+    "name": "Federal Glass Company Sherbert Glasses",
+    "type": "Uranium",
+    "company": "Federal Glass Company",
+    "pattern": "FEG6",
+    "dates": "1929-1939",
+    "price": null,
+    "cpm": 62,
+    "image": null
+  },
+  {
+    "name": "Jeanette Glass Cherry Plate",
+    "type": "Uranium",
+    "company": "Jeanette Glass",
+    "pattern": "Cherry Blossom",
+    "dates": "1930-1939",
+    "price": null,
+    "cpm": 65,
+    "image": null
+  },
+  {
+    "name": "Fenton Bon Bon dish",
+    "type": "Uranium",
+    "company": "Fenton",
+    "pattern": "Hobnail",
+    "dates": null,
+    "price": null,
+    "cpm": 95,
+    "image": null
+  },
+  {
+    "name": "Fruit Juicer",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": 42,
+    "image": null
+  },
+  {
+    "name": "Plain Tea Saucer",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": 52,
+    "image": null
+  },
+  {
+    "name": "Simple Wine Glass",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": 126,
+    "image": null
+  },
+  {
+    "name": "Federal Glass Company Tea Cup",
+    "type": "Uranium",
+    "company": "Federal Glass Company",
+    "pattern": "Rope Pattern",
+    "dates": null,
+    "price": null,
+    "cpm": 50,
+    "image": null
+  },
+  {
+    "name": "Federal Glass Company Saucer",
+    "type": "Uranium",
+    "company": "Federal Glass Company",
+    "pattern": "Rope Pattern",
+    "dates": null,
+    "price": null,
+    "cpm": 92,
+    "image": null
+  },
+  {
+    "name": "Spiral Plate",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": 125,
+    "image": null
+  },
+  {
+    "name": "Shot Glasses",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": 34,
+    "image": null
+  },
+  {
+    "name": "Anchor Hocking Syrup Jar",
+    "type": "Uranium",
+    "company": "Anchor Hocking",
+    "pattern": null,
+    "dates": "1930-1939",
+    "price": null,
+    "cpm": 44,
+    "image": null
+  },
+  {
+    "name": "Oil / Vinegar Cruet",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": "1930-1939",
+    "price": null,
+    "cpm": 38,
+    "image": null
+  },
+  {
+    "name": "SunFlower Cake Dish",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": 35,
+    "image": null
+  },
+  {
+    "name": "Lined Flower Plate",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Fenton Daisy Love Bird",
+    "type": "Custard",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Fenton BlueBird Basket",
+    "type": "Custard",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Fenton Rose Swan",
+    "type": "Custard",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Heisey Souvenir Creamer",
+    "type": "Custard",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Cambridge Glass toothpick holder",
+    "type": "Custard",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Fenton Vaseline Shoe",
+    "type": "Vaseline",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Fenton Vaseline top hat",
+    "type": "Vaseline",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Flower Frog",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Vaseline salt shaker",
+    "type": "Vaseline",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Elephant cigarette holder",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "green dinner plate",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "green Cameo plate",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "large green oil cruet",
+    "type": "Uranium",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "small jadeite bowl",
+    "type": "Jadeite",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "large hamilton beach mixing bowl",
+    "type": "Jadeite",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Hamilton Beach Mixer",
+    "type": "Jadeite",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Carnival Glass Vase",
+    "type": "Carnival",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Independence Plate",
+    "type": "Carnival",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  },
+  {
+    "name": "Indiana glass punch bowl",
+    "type": "Carnival",
+    "company": null,
+    "pattern": null,
+    "dates": null,
+    "price": null,
+    "cpm": null,
+    "image": null
+  }
+]

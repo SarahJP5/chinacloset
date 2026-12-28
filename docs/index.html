@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarah's China Closet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sarah's China Closet</h1>
+    <p class="subtitle">My antique glass collection</p>
+  </header>
+
+  <main>
+    <section id="summary" class="summary" aria-label="Collection summary"></section>
+
+    <form id="controls" class="controls" role="search">
+      <label>Search
+        <input id="search" type="search" placeholder="Name, company, pattern…" autocomplete="off">
+      </label>
+      <label>Type
+        <select id="type"></select>
+      </label>
+      <label>Sort by
+        <select id="sort"></select>
+      </label>
+    </form>
+
+    <p id="message" role="status"></p>
+    <section id="grid" class="grid" aria-label="Collection"></section>
+  </main>
+
+  <noscript><p class="message">This page needs JavaScript to show the collection.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+import { cardFields, filterItems, sortItems, summarize, uniqueValues } from './lib.js';
+
+const grid = document.getElementById('grid');
+const message = document.getElementById('message');
+const summaryBox = document.getElementById('summary');
+const controls = document.getElementById('controls');
+const searchInput = document.getElementById('search');
+const typeSelect = document.getElementById('type');
+const sortSelect = document.getElementById('sort');
+
+const SORT_OPTIONS = [
+  { label: 'Name (A–Z)', key: 'name', direction: 'asc' },
+  { label: 'CPM (high to low)', key: 'cpm', direction: 'desc' },
+  { label: 'CPM (low to high)', key: 'cpm', direction: 'asc' },
+  { label: 'Oldest first', key: 'year', direction: 'asc' },
+  { label: 'Newest first', key: 'year', direction: 'desc' },
+];
+
+function element(tag, className, text) {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+
+function renderPhoto(item) {
+  if (!item.image) return element('div', 'photo', 'No photo yet');
+  const img = element('img', 'photo');
+  img.src = `images/${item.image}`;
+  img.alt = item.name;
+  img.loading = 'lazy';
+  return img;
+}
+
+function renderCard(item) {
+  const card = element('article', 'card');
+
+  const badge = element('span', 'badge', item.type);
+  badge.dataset.type = item.type;
+
+  const details = element('dl');
+  for (const { label, value } of cardFields(item)) {
+    const row = element('div');
+    row.append(element('dt', '', label), element('dd', '', value));
+    details.append(row);
+  }
+
+  const body = element('div', 'card-body');
+  body.append(element('h2', '', item.name), badge, details);
+  card.append(renderPhoto(item), body);
+  return card;
+}
+
+function renderSummary(items) {
+  const { total, byType, highestCpm } = summarize(items);
+  const parts = [element('span', '', `${total} pieces`)];
+
+  for (const [type, count] of Object.entries(byType)) {
+    const badge = element('span', 'badge', `${count} ${type}`);
+    badge.dataset.type = type;
+    parts.push(badge);
+  }
+  if (highestCpm) {
+    const label = element('span', '', 'Highest CPM: ');
+    label.append(element('strong', '', `${highestCpm.name} (${highestCpm.cpm})`));
+    parts.push(label);
+  }
+  summaryBox.replaceChildren(...parts);
+}
+
+function fillControls(items) {
+  const types = ['All', ...uniqueValues(items, 'type')];
+  typeSelect.replaceChildren(...types.map((type) => new Option(type === 'All' ? 'All types' : type, type)));
+  sortSelect.replaceChildren(...SORT_OPTIONS.map((option, index) => new Option(option.label, index)));
+}
+
+// Show the pieces that match the current search, type and sort choices.
+function showMatches(items) {
+  const { key, direction } = SORT_OPTIONS[sortSelect.value];
+  const matches = sortItems(
+    filterItems(items, { search: searchInput.value, type: typeSelect.value }),
+    key,
+    direction,
+  );
+  grid.replaceChildren(...matches.map(renderCard));
+  message.textContent = matches.length
+    ? `Showing ${matches.length} of ${items.length} pieces`
+    : 'No pieces match your search.';
+}
+
+async function main() {
+  try {
+    const response = await fetch('items.json');
+    if (!response.ok) throw new Error(`items.json returned ${response.status}`);
+    const items = await response.json();
+
+    renderSummary(items);
+    fillControls(items);
+    controls.addEventListener('input', () => showMatches(items));
+    controls.addEventListener('submit', (event) => event.preventDefault());
+    showMatches(items);
+  } catch (error) {
+    message.textContent = 'Sorry, the collection could not be loaded.';
+    console.error(error);
+  }
+}
+
+main();
