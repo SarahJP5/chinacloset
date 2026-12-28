@@ -172,7 +172,7 @@
   {
     "name": "Fenton Daisy Love Bird",
     "type": "Custard",
-    "company": null,
+    "company": "Fenton",
     "pattern": null,
     "dates": null,
     "price": null,
@@ -182,7 +182,7 @@
   {
     "name": "Fenton BlueBird Basket",
     "type": "Custard",
-    "company": null,
+    "company": "Fenton",
     "pattern": null,
     "dates": null,
     "price": null,
@@ -192,7 +192,7 @@
   {
     "name": "Fenton Rose Swan",
     "type": "Custard",
-    "company": null,
+    "company": "Fenton",
     "pattern": null,
     "dates": null,
     "price": null,
@@ -212,7 +212,7 @@
   {
     "name": "Cambridge Glass toothpick holder",
     "type": "Custard",
-    "company": null,
+    "company": "Cambridge Glass",
     "pattern": null,
     "dates": null,
     "price": null,
@@ -222,7 +222,7 @@
   {
     "name": "Fenton Vaseline Shoe",
     "type": "Vaseline",
-    "company": null,
+    "company": "Fenton",
     "pattern": null,
     "dates": null,
     "price": null,
@@ -232,7 +232,7 @@
   {
     "name": "Fenton Vaseline top hat",
     "type": "Vaseline",
-    "company": null,
+    "company": "Fenton",
     "pattern": null,
     "dates": null,
     "price": null,
@@ -322,7 +322,7 @@
   {
     "name": "Hamilton Beach Mixer",
     "type": "Jadeite",
-    "company": null,
+    "company": "Hamilton Beach",
     "pattern": null,
     "dates": null,
     "price": null,
