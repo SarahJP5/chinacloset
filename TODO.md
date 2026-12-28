@@ -1,6 +1,6 @@
 # Website to-do list
 
-Features I want to add to the site eventually. Tick a box with `[x]` when it is done, and add new ideas at the bottom of the right section.
+Features I want to add to the site eventually.
 
 ## Next up
 
@@ -13,6 +13,7 @@ Features I want to add to the site eventually. Tick a box with `[x]` when it is 
 - [ ] Sort by price (once prices are filled in)
 - [ ] Click a card to see a bigger photo and all the details
 - [ ] Show the total value of the collection in the summary bar
+- [ ] Add a wishlist section for pieces I want to collect
 
 ## Done
 
