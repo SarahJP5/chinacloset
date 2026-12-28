@@ -11,6 +11,7 @@
   --vaseline: #d6f26b;
   --jadeite: #7fd6b0;
   --carnival: #c792ff;
+  --all_pieces: #87ffb3;
 }
 
 * { box-sizing: border-box; }
@@ -103,6 +104,31 @@ dd { margin: 0; text-align: right; }
 }
 .summary .badge { margin: 0; }
 .summary strong { color: var(--text); }
+.summary button {
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+.summary button:hover {
+  filter: brightness(1.15);
+}
+.summary button[data-action="clear"]{
+  background: transparent;
+  border: 1px solid var(--all_pieces);
+  color: var(--all_pieces);
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.summary button[data-action="clear"]:hover {
+  background: var(--all_pieces);
+  color: #12161a;
+}
+.summary button:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 2px;
+}
 
 .controls {
   display: flex;

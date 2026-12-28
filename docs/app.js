@@ -56,11 +56,16 @@ function renderCard(item) {
 
 function renderSummary(items) {
   const { total, byType, highestCpm } = summarize(items);
-  const parts = [element('span', '', `${total} pieces`)];
+  
+  const clearButton = element('button', '', `${total} pieces`);
+  clearButton.dataset.action = 'clear';
+  clearButton.type = 'button';
+  const parts = [clearButton];
 
   for (const [type, count] of Object.entries(byType)) {
-    const badge = element('span', 'badge', `${count} ${type}`);
+    const badge = element('button', 'badge', `${count} ${type}`);
     badge.dataset.type = type;
+    badge.type = 'button';
     parts.push(badge);
   }
   if (highestCpm) {
@@ -102,6 +107,16 @@ async function main() {
     renderSummary(items);
     fillControls(items);
     controls.addEventListener('input', () => showMatches(items));
+    summaryBox.addEventListener('click', (event) => {
+      if (event.target.dataset.action === 'clear') {
+        controls.reset();
+        showMatches(items);
+        return;
+      }
+      if (!event.target.dataset.type) return;
+      typeSelect.value = event.target.dataset.type;
+      showMatches(items);
+    });
     controls.addEventListener('submit', (event) => event.preventDefault());
     showMatches(items);
   } catch (error) {
