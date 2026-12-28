@@ -8,13 +8,16 @@ export function startYear(item) {
   return match ? Number(match[0]) : null;
 }
 
-// criteria: { search, type }. An empty search, or a type of "" / "All", means no filter.
-export function filterItems(items, { search = '', type = '' } = {}) {
+// criteria: { search, type, company }. An empty search, or a type/company of "" / "All", means no filter.
+export function filterItems(items, { search = '', type = '', company = '' } = {}) {
   const words = search.trim().toLowerCase();
   const wantedType = type === 'All' ? '' : type;
+  const wantedCompany = company === 'All' ? '' : company;
 
+  // pieces that dont match the filters or have null fields are dropped, instead of being shown 
   return items.filter((item) => {
     if (wantedType && item.type !== wantedType) return false;
+    if (wantedCompany && item.company !== wantedCompany) return false;
     if (!words) return true;
     return SEARCH_FIELDS.some((field) => (item[field] ?? '').toLowerCase().includes(words));
   });

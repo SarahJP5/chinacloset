@@ -42,6 +42,23 @@ test('filterItems combines search and type', () => {
   assert.deepEqual(filterItems(items, { search: 'plate', type: 'Uranium' }), []);
 });
 
+test('filterItems filters by company and treats "All" or empty as no filter', () => {
+  assert.deepEqual(filterItems(items, { company: 'Fenton' }), [shoe]);
+  assert.equal(filterItems(items, { company: 'All' }).length, 4);
+  assert.equal(filterItems(items, { company: '' }).length, 4);
+});
+
+test('filterItems hides pieces with no company when a company is chosen', () => {
+  assert.ok(!filterItems(items, { company: 'Hazel Atlas' }).includes(plate));
+  assert.ok(filterItems(items, { company: 'All' }).includes(plate));
+});
+
+test('filterItems combines company with type and search', () => {
+  assert.deepEqual(filterItems(items, { company: 'Hazel Atlas', type: 'Uranium' }), [goblet]);
+  assert.deepEqual(filterItems(items, { company: 'Hazel Atlas', type: 'Vaseline' }), []);
+  assert.deepEqual(filterItems(items, { company: 'Federal Glass Company', search: 'rope' }), [teacup]);
+});
+
 // --- sortItems ---
 
 test('sortItems by name ignores case and does not change the original array', () => {

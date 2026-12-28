@@ -6,6 +6,7 @@ const summaryBox = document.getElementById('summary');
 const controls = document.getElementById('controls');
 const searchInput = document.getElementById('search');
 const typeSelect = document.getElementById('type');
+const companySelect = document.getElementById('company');
 const sortSelect = document.getElementById('sort');
 
 const SORT_OPTIONS = [
@@ -70,15 +71,17 @@ function renderSummary(items) {
 
 function fillControls(items) {
   const types = ['All', ...uniqueValues(items, 'type')];
+  const companies = ['All', ...uniqueValues(items, 'company')];
   typeSelect.replaceChildren(...types.map((type) => new Option(type === 'All' ? 'All types' : type, type)));
   sortSelect.replaceChildren(...SORT_OPTIONS.map((option, index) => new Option(option.label, index)));
+  companySelect.replaceChildren(...companies.map((company) => new Option(company === 'All' ? 'All companies' : company, company)));
 }
 
 // Show the pieces that match the current search, type and sort choices.
 function showMatches(items) {
   const { key, direction } = SORT_OPTIONS[sortSelect.value];
   const matches = sortItems(
-    filterItems(items, { search: searchInput.value, type: typeSelect.value }),
+    filterItems(items, { search: searchInput.value, type: typeSelect.value, company: companySelect.value }),
     key,
     direction,
   );
