@@ -8,6 +8,11 @@ const searchInput = document.getElementById('search');
 const typeSelect = document.getElementById('type');
 const companySelect = document.getElementById('company');
 const sortSelect = document.getElementById('sort');
+const lightsButton = document.getElementById('lights');
+lightsButton.addEventListener('click', () => {
+  const lightsOff = document.body.classList.toggle('lights-off');
+  lightsButton.textContent = lightsOff ? 'Lights: off' : 'Lights: on';
+});
 
 const SORT_OPTIONS = [
   { label: 'Name (A–Z)', key: 'name', direction: 'asc' },

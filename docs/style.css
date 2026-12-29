@@ -38,6 +38,71 @@ h1 {
 
 .subtitle { margin: 0.25rem 0 0; color: var(--muted); }
 
+/* The light switch: a white wall plate with two screws and a toggle lever.
+   The button's text ("Lights: on / off") stays for screen readers but is hidden visually. */
+#lights {
+  position: relative;
+  display: block;
+  width: 56px;
+  height: 88px;
+  margin: 1rem auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  font-size: 0;
+  color: transparent;
+  cursor: pointer;
+  background:
+    /* screw slots */
+    linear-gradient(45deg, transparent 42%, #858b91 42% 58%, transparent 58%) 24px 10px / 8px 8px no-repeat,
+    linear-gradient(-30deg, transparent 42%, #858b91 42% 58%, transparent 58%) 24px 70px / 8px 8px no-repeat,
+    /* screw heads */
+    radial-gradient(circle at 28px 14px, #dfe2e5 0 4.5px, #9ca2a8 5px 6px, transparent 6.5px),
+    radial-gradient(circle at 28px 74px, #dfe2e5 0 4.5px, #9ca2a8 5px 6px, transparent 6.5px),
+    /* the plate */
+    linear-gradient(160deg, #ffffff, #e6e9ec);
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 0 0 1px rgba(0, 0, 0, 0.18),
+    0 8px 18px rgba(0, 0, 0, 0.55);
+}
+
+/* The opening in the plate that the lever sits in */
+#lights::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 36px;
+  transform: translate(-50%, -50%);
+  border-radius: 3px;
+  background: linear-gradient(#a9aeb4, #cfd3d7);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* The lever: up when the lights are on, down when they are off */
+#lights::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 17px;
+  transform: translate(-50%, calc(-50% - 9px));
+  transition: transform 0.15s ease-out;
+  border-radius: 2px;
+  background: linear-gradient(#ffffff, #d9dce0);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.45);
+}
+
+.lights-off #lights::after {
+  transform: translate(-50%, calc(-50% + 9px));
+}
+
+#lights:hover { filter: brightness(1.04); }
+#lights:focus-visible { outline: 2px solid var(--glow); outline-offset: 4px; }
+
 main { max-width: 72rem; margin: 0 auto; padding: 0 1rem 3rem; }
 
 #message { text-align: center; color: var(--muted); }
@@ -78,6 +143,10 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 1rem 3rem; }
 }
 .photo-pair:hover .uv{
   opacity: 1; 
+}
+
+.lights-off .photo-pair .uv {
+  opacity: 1;
 }
 
 .card-body { padding: 0.9rem 1rem 1rem; }

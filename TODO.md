@@ -6,7 +6,7 @@ Features I want to add to the site eventually.
 
 - [ ] Add photos of each piece (see "Adding photos" in the README)
 - [ ] Fill in the Avg Sale Price column
-- [ ] Add a light switch button to the page (a real button with a clear "Lights: on / off" label). Lights on is the bright, cheery look (see the next item): normal photos, with the black light photo on hover (on phones, tapping a photo shows it and tapping elsewhere goes back, which already works). Lights off is today's dark, glowing look and shows the black light photo on every card that has one, so people can see all the glow at once. Pieces with no black light photo keep their normal photo, darkened, so the glowing ones stand out
+- [ ] Add a light switch button to the page (a real button with a clear "Lights: on / off" label). Lights on is the bright, cheery look (see the next item): normal photos, with the black light photo on hover (on phones, tapping a photo shows it and tapping elsewhere goes back, which already works). Lights off is today's dark, glowing look and shows the black light photo on every card that has one, so people can see all the glow at once. For pieces that don't glow, take a dark black light photo of them too and put it in the UV Image column, so every piece matches in lights-off mode with no extra code
 - [ ] Give the default (lights on) look a bright, cheery, stained glass feel, and keep today's dark look as the lights-off look. The colors already live in variables at the top of style.css, so the plan is a second set of colors for the lights-off state. Stained glass ideas: jewel-tone panels, thin dark "lead line" borders around cards and badges, soft colored gradients. Check that text stays easy to read on the bright colors
 
 ## Ideas
