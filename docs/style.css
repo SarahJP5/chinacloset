@@ -22,16 +22,16 @@
 
 /* Lights off: the dark, glowing black light look */
 .lights-off {
-  --bg: #12161a;
-  --card: #1c2228;
-  --text: #e8ece6;
-  --muted: #98a39a;
+  --bg: #150f24;
+  --card: #201836;
+  --text: #efeaf8;
+  --muted: #a99fc2;
   --glow: #9dff3b;
-  --border: #2a323a;
+  --border: #38294f;
   --card-shadow: none;
   --plate-shadow: 0 8px 18px rgba(0, 0, 0, 0.55);
   --badge-text: #12161a;
-  --photo-bg: radial-gradient(circle at 50% 40%, rgba(157, 255, 59, 0.18), #161b20 70%);
+  --photo-bg: radial-gradient(circle at 50% 40%, rgba(157, 255, 59, 0.18), #1a1330 70%);
 
   --uranium: #9dff3b;
   --custard: #f3e3a1;
