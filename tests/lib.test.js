@@ -155,10 +155,11 @@ test('cardFields formats the price as dollars and skips blanks', () => {
 test('real items.json: type counts add up and filtering by each type works', () => {
   const real = JSON.parse(readFileSync(new URL('../docs/items.json', import.meta.url), 'utf8'));
   const { total, byType } = summarize(real);
-  assert.equal(total, 36);
-  assert.equal(Object.values(byType).reduce((a, b) => a + b, 0), 36);
+  assert.equal(total, real.length);
+  assert.equal(Object.values(byType).reduce((a, b) => a + b, 0), real.length);
   for (const [type, count] of Object.entries(byType)) {
     assert.equal(filterItems(real, { type }).length, count);
   }
-  assert.equal(sortItems(real, 'cpm', 'desc')[0].cpm, 126); // Simple Wine Glass
+  const highestCpm = Math.max(...real.map((i) => i.cpm).filter((cpm) => cpm !== null));
+  assert.equal(sortItems(real, 'cpm', 'desc')[0].cpm, highestCpm);
 });

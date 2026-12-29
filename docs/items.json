@@ -7,7 +7,8 @@
     "dates": "1920-1929",
     "price": null,
     "cpm": 27,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Federal Glass Company Tea Cups",
@@ -17,7 +18,8 @@
     "dates": "1935-1936",
     "price": null,
     "cpm": 65,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Federal Glass Company Saucers",
@@ -27,7 +29,8 @@
     "dates": "1935-1936",
     "price": null,
     "cpm": 93,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Federal Glass Company Sherbert Glasses",
@@ -37,7 +40,8 @@
     "dates": "1929-1939",
     "price": null,
     "cpm": 62,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Jeanette Glass Cherry Plate",
@@ -47,7 +51,8 @@
     "dates": "1930-1939",
     "price": null,
     "cpm": 65,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Fenton Bon Bon dish",
@@ -57,7 +62,8 @@
     "dates": null,
     "price": null,
     "cpm": 95,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Fruit Juicer",
@@ -67,7 +73,8 @@
     "dates": null,
     "price": null,
     "cpm": 42,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Plain Tea Saucer",
@@ -77,7 +84,8 @@
     "dates": null,
     "price": null,
     "cpm": 52,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Simple Wine Glass",
@@ -87,7 +95,8 @@
     "dates": null,
     "price": null,
     "cpm": 126,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Federal Glass Company Tea Cup",
@@ -97,7 +106,8 @@
     "dates": null,
     "price": null,
     "cpm": 50,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Federal Glass Company Saucer",
@@ -107,7 +117,8 @@
     "dates": null,
     "price": null,
     "cpm": 92,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Spiral Plate",
@@ -117,7 +128,8 @@
     "dates": null,
     "price": null,
     "cpm": 125,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Shot Glasses",
@@ -127,7 +139,8 @@
     "dates": null,
     "price": null,
     "cpm": 34,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Anchor Hocking Syrup Jar",
@@ -137,7 +150,8 @@
     "dates": "1930-1939",
     "price": null,
     "cpm": 44,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Oil / Vinegar Cruet",
@@ -147,7 +161,8 @@
     "dates": "1930-1939",
     "price": null,
     "cpm": 38,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "SunFlower Cake Dish",
@@ -157,7 +172,8 @@
     "dates": null,
     "price": null,
     "cpm": 35,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Lined Flower Plate",
@@ -167,7 +183,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Fenton Daisy Love Bird",
@@ -177,7 +194,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "daisy_bird_day.jpg"
+    "image": "daisy_bird_day.jpg",
+    "uvImage": "daisy_bird_UV.jpg"
   },
   {
     "name": "Fenton BlueBird Basket",
@@ -187,7 +205,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "basket_day.jpg"
+    "image": "basket_day.jpg",
+    "uvImage": "basket_UV.jpg"
   },
   {
     "name": "Fenton Rose Swan",
@@ -197,7 +216,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "swan_day.jpg"
+    "image": "swan_day.jpg",
+    "uvImage": "swan_UV.jpg"
   },
   {
     "name": "Heisey Souvenir Creamer",
@@ -207,7 +227,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Cambridge Glass toothpick holder",
@@ -217,7 +238,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Fenton Vaseline Shoe",
@@ -227,7 +249,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "shoe_day.jpg"
+    "image": "shoe_day.jpg",
+    "uvImage": "shoe_UV.jpg"
   },
   {
     "name": "Fenton Vaseline top hat",
@@ -237,7 +260,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "hat_day.jpg"
+    "image": "hat_day.jpg",
+    "uvImage": "hat_UV.jpg"
   },
   {
     "name": "Flower Frog",
@@ -247,7 +271,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "flower_frog_day.jpg"
+    "image": "flower_frog_day.jpg",
+    "uvImage": "flower_frog_UV.jpg"
   },
   {
     "name": "Vaseline salt shaker",
@@ -257,7 +282,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Elephant cigarette holder",
@@ -267,7 +293,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": "elephant_day.jpg"
+    "image": "elephant_day.jpg",
+    "uvImage": "elephant_UV.jpg"
   },
   {
     "name": "green dinner plate",
@@ -277,7 +304,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "green Cameo plate",
@@ -287,7 +315,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "large green oil cruet",
@@ -297,7 +326,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "small jadeite bowl",
@@ -307,7 +337,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "large hamilton beach mixing bowl",
@@ -317,7 +348,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Hamilton Beach Mixer",
@@ -327,7 +359,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Carnival Glass Vase",
@@ -337,7 +370,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Independence Plate",
@@ -347,7 +381,8 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   },
   {
     "name": "Indiana glass punch bowl",
@@ -357,6 +392,7 @@
     "dates": null,
     "price": null,
     "cpm": null,
-    "image": null
+    "image": null,
+    "uvImage": null
   }
 ]

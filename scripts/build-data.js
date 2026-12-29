@@ -17,6 +17,7 @@ const COLUMNS = {
   avgsaleprice: 'price',
   cpmnoalpha: 'cpm',
   image: 'image',
+  uvimage: 'uvImage',
 };
 const REQUIRED = { name: 'Item Name', type: 'Type' }; // field -> column title, for error messages
 const NUMBER_FIELDS = ['price', 'cpm'];
@@ -72,7 +73,7 @@ export function buildItems(csvText) {
   }
 
   return dataRows.map((cells, index) => {
-    const item = { name: null, type: null, company: null, pattern: null, dates: null, price: null, cpm: null, image: null };
+    const item = { name: null, type: null, company: null, pattern: null, dates: null, price: null, cpm: null, image: null, uvImage: null };
     fieldAt.forEach((field, col) => {
       if (!field) return;
       item[field] = NUMBER_FIELDS.includes(field) ? cleanNumber(cells[col]) : cleanText(cells[col]);

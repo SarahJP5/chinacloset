@@ -32,7 +32,16 @@ function renderPhoto(item) {
   img.src = `images/${item.image}`;
   img.alt = item.name;
   img.loading = 'lazy';
-  return img;
+
+  if (!item.uvImage) return img;
+  const uvImg = element('img', 'photo uv');
+  uvImg.src = `images/${item.uvImage}`;
+  uvImg.alt = `${item.name} under black light`;
+  uvImg.loading = 'lazy';
+
+  const pair = element('div', 'photo-pair');
+  pair.append(img, uvImg);
+  return pair;
 }
 
 function renderCard(item) {

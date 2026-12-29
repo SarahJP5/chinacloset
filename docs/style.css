@@ -67,6 +67,19 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 1rem 3rem; }
   font-size: 0.85rem;
 }
 
+.photo-pair {
+  position: relative; 
+}
+.photo-pair .uv {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.photo-pair:hover .uv{
+  opacity: 1; 
+}
+
 .card-body { padding: 0.9rem 1rem 1rem; }
 
 .card h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
