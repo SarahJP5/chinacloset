@@ -11,11 +11,10 @@ Features I want to add to the site eventually.
 
 - [ ] Remember the light switch setting between visits (probably better to start with the lights on every time)
 - [ ] Add a small "glows" chip in the corner of the photo on cards that have a black light photo, so people know to flip the light switch to see it
-- [ ] On pieces that don't fluoresce (like carnival glass), show a note such as "Doesn't glow under UV" (needs a marker in the UV Image column, e.g. `none`, so it isn't confused with "not photographed yet")
+- [ ] On pieces that don't fluoresce (if any turn up), show a note such as "Doesn't glow under UV" (needs a marker in the UV Image column, e.g. `none`, so it isn't confused with "not photographed yet")
 - [ ] Add a separate "What is uranium glass?" page explaining what it is and why I collect it, linked from the header (a plain HTML file in docs/ that reuses style.css)
 - [ ] Add a "Details" button to each card that opens a bigger photo and all the details, showing both the normal and black light photos. Use an explicit button, not a clickable card, so the button is the only thing that opens it
 - [ ] Add a tag for uranium glaze (like glazed dishes). It needs a color in both modes (a peach/orange for lights on, a brighter orange for lights off, previewed and looked good) and three edits in style.css: a `--glaze` color in `:root`, one in `.lights-off`, and a `.badge[data-type="Uranium Glaze"], .card[data-type="Uranium Glaze"]` line. The Type text in the CSV has to match exactly. Wait and see how the tags feel first: the glow and shine on each tag may be getting a bit much with more types
-- [ ] Decide whether to remove carnival glass from the collection (it doesn't glow under UV, so it doesn't fit the black light theme). That would mean removing those rows from the CSV and the Carnival tag color from style.css
 - [ ] Show the total value of the collection in the summary bar
 - [ ] Add a wishlist section for pieces I want to collect
 
@@ -31,3 +30,4 @@ Features I want to add to the site eventually.
 - [x] Add a light switch button to the page (a real button with a clear "Lights: on / off" label). Lights on is the bright, cheery look (see the next item): normal photos. Lights off is today's dark, glowing look and shows the black light photo on every card that has one, so people can see all the glow at once. For pieces that don't glow, take a dark black light photo of them too and put it in the UV Image column, so every piece matches in lights-off mode with no extra code
 - [x] Give the default (lights on) look a bright, cheery, stained glass inspired feel ("Sun catcher"): pale blue page, white cards, soft outlines, glassy sweeping title, glossy glowing tags, cards that lift and glow in the piece's color with a one-time photo shine, drifting colored light, a color fade when the switch flips, and reduce-motion support. Today's dark look stays as the lights-off look
 - [x] Give the lights-off mode a purple black light tint
+- [x] Remove carnival glass from the collection (it doesn't glow under UV): rows, tag color and README mention removed

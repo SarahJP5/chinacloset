@@ -361,38 +361,5 @@
     "cpm": null,
     "image": null,
     "uvImage": null
-  },
-  {
-    "name": "Carnival Glass Vase",
-    "type": "Carnival",
-    "company": null,
-    "pattern": null,
-    "dates": null,
-    "price": null,
-    "cpm": null,
-    "image": null,
-    "uvImage": null
-  },
-  {
-    "name": "Independence Plate",
-    "type": "Carnival",
-    "company": null,
-    "pattern": null,
-    "dates": null,
-    "price": null,
-    "cpm": null,
-    "image": null,
-    "uvImage": null
-  },
-  {
-    "name": "Indiana glass punch bowl",
-    "type": "Carnival",
-    "company": null,
-    "pattern": null,
-    "dates": null,
-    "price": null,
-    "cpm": null,
-    "image": null,
-    "uvImage": null
   }
 ]

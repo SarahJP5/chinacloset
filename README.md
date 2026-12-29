@@ -28,7 +28,7 @@ Columns:
 | Column | Notes |
 | --- | --- |
 | Item Name | **Required** |
-| Type | **Required.** Uranium, Custard, Vaseline, Jadeite, Carnival, or a new type. A new type appears in the filter automatically |
+| Type | **Required.** Uranium, Custard, Vaseline, Jadeite, or a new type. A new type appears in the filter automatically |
 | Production Company | Optional |
 | Pattern Name | Optional |
 | Production Dates | Optional, like `1930-1939`. Sorting by age uses the first year |
