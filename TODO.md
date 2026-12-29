@@ -7,13 +7,13 @@ Features I want to add to the site eventually.
 - [ ] Add photos of each piece (see "Adding photos" in the README)
 - [ ] Fill in the Avg Sale Price column
 - [ ] Give the default (lights on) look a bright, cheery, stained glass inspired feel ("Sun catcher" design), and keep today's dark glowing look as the lights-off look. The colors already live in variables at the top of style.css, so the plan is a second set of colors that applies when the lights are on. The design:
-  - [ ] Palette: pale blue page, white cards, pastel "glass" colors for the tags and photo areas (mint, honey, rose, sky, lilac), rounded corners
-  - [ ] Soft, subtle outlines on cards, tags and photo dividers (a low-opacity slate blue, 1px), not harsh black lines, plus a faint card shadow
-  - [ ] Glassy title: a single teal-to-blue gradient fill with a white highlight sweeping across it, and a soft blue glow (no rainbow). Looks like light through glass, like the current green glow
-  - [ ] Glossy tags: a shiny highlight along the top edge and a soft glow in each tag's own color; on hover they lift slightly
-  - [ ] Cards: on hover they lift and glow in the piece's color, and a shine sweeps across the photo once (it plays when the mouse moves onto the card, and does not sweep back when the mouse leaves)
-  - [ ] Drifting light: soft pink, blue and yellow patches of light that move slowly in the page background
-  - [ ] Fade the colors when the light switch is flipped, so it feels like a light turning on
+  - [x] Palette: pale blue page, white cards, pastel "glass" colors for the tags and photo areas (mint, honey, rose, sky, lilac), rounded corners
+  - [x] Soft, subtle outlines on cards, tags and photo dividers (a low-opacity slate blue, 1px), not harsh black lines, plus a faint card shadow
+  - [x] Glassy title: a single teal-to-blue gradient fill with a white highlight sweeping across it, and a soft blue glow (no rainbow). Looks like light through glass, like the current green glow
+  - [x] Glossy tags: a shiny highlight along the top edge and a soft glow in each tag's own color; on hover they lift slightly
+  - [x] Cards: on hover they lift and glow in the piece's color, and a shine sweeps across the photo once (it plays when the mouse moves onto the card, and does not sweep back when the mouse leaves)
+  - [x] Drifting light: soft pink, blue and yellow patches of light that move slowly in the page background
+  - [x] Fade the colors when the light switch is flipped, so it feels like a light turning on
   - [ ] Respect "reduce motion" settings (stop the animations), and check the drifting background on an older phone
   - [ ] Check that text stays easy to read on the bright colors
 
