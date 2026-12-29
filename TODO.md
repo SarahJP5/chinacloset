@@ -12,6 +12,7 @@ Features I want to add to the site eventually.
 - [ ] Click a card to see a bigger photo and all the details
 - [ ] Show the total value of the collection in the summary bar
 - [ ] Add a wishlist section for pieces I want to collect
+- [ ] Show two photos for each piece: the normal-light photo by default, and the black light (UV) photo when hovering over it
 
 ## Done
 
