@@ -14,6 +14,8 @@ Features I want to add to the site eventually.
 - [ ] On pieces that don't fluoresce (like carnival glass), show a note such as "Doesn't glow under UV" (needs a marker in the UV Image column, e.g. `none`, so it isn't confused with "not photographed yet")
 - [ ] Add a separate "What is uranium glass?" page explaining what it is and why I collect it, linked from the header (a plain HTML file in docs/ that reuses style.css)
 - [ ] Add a "Details" button to each card that opens a bigger photo and all the details, showing both the normal and black light photos. Use an explicit button, not a clickable card, so the button is the only thing that opens it
+- [ ] Add a tag for uranium glaze (like glazed dishes). It needs a color in both modes (a peach/orange for lights on, a brighter orange for lights off, previewed and looked good) and three edits in style.css: a `--glaze` color in `:root`, one in `.lights-off`, and a `.badge[data-type="Uranium Glaze"], .card[data-type="Uranium Glaze"]` line. The Type text in the CSV has to match exactly. Wait and see how the tags feel first: the glow and shine on each tag may be getting a bit much with more types
+- [ ] Decide whether to remove carnival glass from the collection (it doesn't glow under UV, so it doesn't fit the black light theme). That would mean removing those rows from the CSV and the Carnival tag color from style.css
 - [ ] Show the total value of the collection in the summary bar
 - [ ] Add a wishlist section for pieces I want to collect
 
