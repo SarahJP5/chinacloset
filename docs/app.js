@@ -51,6 +51,7 @@ function renderPhoto(item) {
 
 function renderCard(item) {
   const card = element('article', 'card');
+  card.dataset.type = item.type;
 
   const badge = element('span', 'badge', item.type);
   badge.dataset.type = item.type;
@@ -64,14 +65,16 @@ function renderCard(item) {
 
   const body = element('div', 'card-body');
   body.append(element('h2', '', item.name), badge, details);
-  card.append(renderPhoto(item), body);
+  const frame = element('div', 'photo-frame');
+  frame.append(renderPhoto(item));
+  card.append(frame, body);
   return card;
 }
 
 function renderSummary(items) {
   const { total, byType, highestCpm } = summarize(items);
   
-  const clearButton = element('button', '', `${total} pieces`);
+  const clearButton = element('button', 'badge', `${total} pieces`);
   clearButton.dataset.action = 'clear';
   clearButton.type = 'button';
   const parts = [clearButton];
