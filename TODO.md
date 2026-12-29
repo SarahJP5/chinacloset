@@ -6,17 +6,17 @@ Features I want to add to the site eventually.
 
 - [ ] Add photos of each piece (see "Adding photos" in the README)
 - [ ] Fill in the Avg Sale Price column
-- [ ] Add a light switch button to the page (a real button with a clear "Lights: on / off" label). Lights on is the bright, cheery look (see the next item): normal photos, with the black light photo on hover. Lights off is today's dark, glowing look and shows the black light photo on every card that has one, so it also works on phones, which can't hover. Pieces with no black light photo keep their normal photo, darkened, so the glowing ones stand out
+- [ ] Add a light switch button to the page (a real button with a clear "Lights: on / off" label). Lights on is the bright, cheery look (see the next item): normal photos, with the black light photo on hover (on phones, tapping a photo shows it and tapping elsewhere goes back, which already works). Lights off is today's dark, glowing look and shows the black light photo on every card that has one, so people can see all the glow at once. Pieces with no black light photo keep their normal photo, darkened, so the glowing ones stand out
 - [ ] Give the default (lights on) look a bright, cheery, stained glass feel, and keep today's dark look as the lights-off look. The colors already live in variables at the top of style.css, so the plan is a second set of colors for the lights-off state. Stained glass ideas: jewel-tone panels, thin dark "lead line" borders around cards and badges, soft colored gradients. Check that text stays easy to read on the bright colors
 
 ## Ideas
 
 - [ ] Make the lights-off mode feel even more like a black light, for example with a purple tint (try it and see if it looks good)
 - [ ] Remember the light switch setting between visits (probably better to start with the lights on every time)
-- [ ] Add a small "glows" chip in the corner of the photo on cards that have a black light photo, so people know to hover on a computer (the light switch may make this unnecessary)
+- [ ] Add a small "glows" chip in the corner of the photo on cards that have a black light photo, so people know to hover on a computer or tap on a phone (the light switch may make this less necessary)
 - [ ] On pieces that don't fluoresce (like carnival glass), show a note such as "Doesn't glow under UV" (needs a marker in the UV Image column, e.g. `none`, so it isn't confused with "not photographed yet")
 - [ ] Add a separate "What is uranium glass?" page explaining what it is and why I collect it, linked from the header (a plain HTML file in docs/ that reuses style.css)
-- [ ] Click a card to see a bigger photo and all the details (show both the normal and black light photos there, so phone users can see the glow without the light switch)
+- [ ] Add a "Details" button to each card that opens a bigger photo and all the details, showing both the normal and black light photos. Use an explicit button, not a clickable card, so tapping the photo keeps doing only the black light hover/tap
 - [ ] Show the total value of the collection in the summary bar
 - [ ] Add a wishlist section for pieces I want to collect
 
