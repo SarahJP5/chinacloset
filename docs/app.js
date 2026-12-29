@@ -85,11 +85,6 @@ function renderSummary(items) {
     badge.type = 'button';
     parts.push(badge);
   }
-  if (highestCpm) {
-    const label = element('span', '', 'Highest CPM: ');
-    label.append(element('strong', '', `${highestCpm.name} (${highestCpm.cpm})`));
-    parts.push(label);
-  }
   summaryBox.replaceChildren(...parts);
 }
 
