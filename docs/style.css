@@ -239,10 +239,6 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 1rem 3rem; }
   opacity: 0;
   transition: opacity 0.3s;
 }
-.photo-pair:hover .uv{
-  opacity: 1; 
-}
-
 .lights-off .photo-pair .uv {
   opacity: 1;
 }
