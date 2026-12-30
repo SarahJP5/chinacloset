@@ -241,7 +241,16 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 1rem 3rem; }
   opacity: 1;
 }
 
-.card-body { padding: 0.9rem 1rem 1rem; }
+/* Cards in a row are the same height; the body fills the card so the Details button sits at the bottom right */
+.card { display: flex; flex-direction: column; }
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1rem 1rem;
+}
+.card-body .badge { align-self: flex-start; }
+.card-body dl { margin-bottom: 0.75rem; }
 
 .card h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
 
@@ -272,6 +281,53 @@ dl { margin: 0; font-size: 0.9rem; }
 dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.15rem 0; }
 dt { color: var(--muted); }
 dd { margin: 0; text-align: right; }
+
+/* The Details button on each card, and the Close button in the popup */
+.details, #details-close {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--glow);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.details { margin-top: auto; align-self: flex-end; }
+.details:hover, #details-close:hover {
+  background: var(--glow);
+  color: var(--badge-text);
+}
+.details:focus-visible, #details-close:focus-visible {
+  outline: 2px solid var(--glow);
+  outline-offset: 2px;
+}
+
+/* The popup */
+#details {
+  width: min(44rem, 92vw);
+  max-height: 90vh;
+  padding: 1.25rem 1.5rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--card);
+  color: var(--text);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+#details::backdrop { background: rgba(10, 8, 20, 0.6); }
+#details-close { display: block; margin-left: auto; }
+#details-content h2 { margin: 0 0 0.5rem; font-size: 1.4rem; }
+#details-content dl { font-size: 1rem; }
+
+/* Normal photo and black light photo side by side; they stack on narrow screens */
+.detail-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.detail-photos .photo { border-radius: 0.6rem; }
 
 .summary {
   display: flex;

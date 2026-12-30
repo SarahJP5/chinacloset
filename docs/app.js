@@ -13,6 +13,12 @@ lightsButton.addEventListener('click', () => {
   const lightsOff = document.body.classList.toggle('lights-off');
   lightsButton.textContent = lightsOff ? 'Lights: off' : 'Lights: on';
 });
+const detailsDialog = document.getElementById('details');
+const detailsContent = document.getElementById('details-content');
+const detailsClose = document.getElementById('details-close');
+detailsClose.addEventListener('click', ()=> {
+  detailsDialog.close();
+});
 
 const SORT_OPTIONS = [
   { label: 'Name (A–Z)', key: 'name', direction: 'asc' },
@@ -49,6 +55,50 @@ function renderPhoto(item) {
   return pair;
 }
 
+
+function renderDetails(item){
+  const details = element('dl');
+  for (const { label, value } of cardFields(item)) {
+    const row = element('div');
+    row.append(element('dt', '', label), element('dd', '', value));
+    details.append(row);
+  }
+  return details;
+}
+
+function renderDetailPhotos(item) {
+  const photos = element('div', 'detail-photos');
+  if (!item.image) {
+    photos.append(element('div', 'photo', 'No photo yet'));
+    return photos;
+  }
+  const img = element('img', 'photo');
+  img.src = `images/${item.image}`;
+  img.alt = item.name;
+  photos.append(img);
+
+  if (item.uvImage) {
+    const uvImg = element('img', 'photo');
+    uvImg.src = `images/${item.uvImage}`;
+    uvImg.alt = `${item.name} under black light`;
+    photos.append(uvImg);
+  }
+  return photos;
+}
+
+function showDetails(item) {
+  const badge = element('span', 'badge', item.type);
+  badge.dataset.type = item.type;
+
+  detailsContent.replaceChildren(
+    element('h2', '', item.name),
+    badge,
+    renderDetailPhotos(item),
+    renderDetails(item),
+  );
+  detailsDialog.showModal();
+}
+
 function renderCard(item) {
   const card = element('article', 'card');
   card.dataset.type = item.type;
@@ -56,15 +106,18 @@ function renderCard(item) {
   const badge = element('span', 'badge', item.type);
   badge.dataset.type = item.type;
 
-  const details = element('dl');
-  for (const { label, value } of cardFields(item)) {
-    const row = element('div');
-    row.append(element('dt', '', label), element('dd', '', value));
-    details.append(row);
-  }
+  const detailsButton = element('button', 'details');
+  detailsButton.textContent = 'Details';
+  detailsButton.type = 'button';
+
+  detailsButton.addEventListener('click', () => {
+    showDetails(item);
+  });
+
+  const details = renderDetails(item); 
 
   const body = element('div', 'card-body');
-  body.append(element('h2', '', item.name), badge, details);
+  body.append(element('h2', '', item.name), badge, details, detailsButton);
   const frame = element('div', 'photo-frame');
   frame.append(renderPhoto(item));
   card.append(frame, body);
