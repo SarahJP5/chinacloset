@@ -10,6 +10,7 @@ Features I want to add to the site eventually.
 ## Ideas
 
 - [ ] Remember the light switch setting between visits (probably better to start with the lights on every time)
+- [ ] Change the light switch into a pull chain (like on a lamp or ceiling light) that follows the visitor as they scroll, so they can change the lights without scrolling back to the top. Keep it a real `<button>` with the "Lights: on / off" label for screen readers and keyboards, draw the chain and pull with CSS (like the switch plate), and use `position: fixed` or `sticky` so it stays on screen. Things to decide: keep it small and in a corner on phones so it doesn't cover cards or the Details popup, and have it "pull" down and spring back when clicked (reduce-motion support)
 - [ ] Add a small "glows" chip in the corner of the photo on cards that have a black light photo, so people know to flip the light switch to see it
 - [ ] On pieces that don't fluoresce (if any turn up), show a note such as "Doesn't glow under UV" (needs a marker in the UV Image column, e.g. `none`, so it isn't confused with "not photographed yet")
 - [ ] Add a separate "What is uranium glass?" page explaining what it is and why I collect it, linked from the header (a plain HTML file in docs/ that reuses style.css)
